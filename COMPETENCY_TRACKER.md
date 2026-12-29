@@ -11,18 +11,18 @@
 
 | Area | Skill | Level | Evidence | Date |
 |---|---|---|---|---|
-| **Python** | Functions, loops, collections | 0 | | |
-| | Strings, dicts, text processing | 0 | | |
-| | Comprehensions, sorting with `key` | 0 | | |
+| **Python** | Functions, loops, collections | 3 | Diagnostic A1–A4; Wk 1 Ex 1.2, 1.3 with no hints. Ex 1.1 still checks *even* instead of *positive* | 2026-12-29 |
+| | Strings, dicts, text processing | 3 | Wk 1 Ex 1.5, 1.6; blank-page rebuild of `tokenize`/`word_counts` passed in 10 min (only looked up type-hint syntax) | 2026-12-29 |
+| | Comprehensions, sorting with `key` | 2 | Wk 1 Ex 1.7 (3 hints); can explain `(-item[1], item[0])` | 2026-12-29 |
 | | Files, CSV, exceptions | 0 | | |
 | | Classes, dataclasses | 0 | | |
 | | Modules and packages | 0 | | |
-| **Engineering** | Reading tracebacks; the debugging method | 0 | | |
+| **Engineering** | Reading tracebacks; the debugging method | 2 | Wk 1 bugs 1, 3, 4, 5 fixed alone; bug 2 needed hints; bug 3 explanation and "read a traceback top to bottom" were wrong | 2026-12-29 |
 | | Debugger (breakpoints, stepping) | 0 | | |
 | | pytest: writing meaningful tests, edge cases | 0 | | |
 | | Randomised and reference testing | 0 | | |
-| | Git: commit, branch, PR, merge | 0 | | |
-| | Dependency management and virtual environments | 0 | | |
+| | Git: commit, branch, PR, merge | 2 | Wk 1 Git Tasks 1–8; daily commits on `week01`. No PR yet; restore/revert explanations need correcting | 2026-12-29 |
+| | Dependency management and virtual environments | 2 | Set up `.iasenv` from the README | 2026-12-29 |
 | | Logging, configs, CLI scripts | 0 | | |
 | | CI (GitHub Actions) | 0 | | |
 | | Reproducible experiments (seeds, pinned dependencies, one-command runs) | 0 | | |
