@@ -14,3 +14,11 @@ One entry per week. Be honest: this log is evidence for the competency tracker.
 - Blank-page rebuild time: 10 mins but had to look at the type
 - One thing that was hard: remebering tokenize, what type the functions takes and returns 
 - One thing that clicked: key=lambda item: (-item[1], item[0)
+
+# Week 2
+- Hours (Day 1: 1 hour, Day 2: 1.5 hours , Day 3: _ , Day 4: _
+- Hints opened (exercise number and hint number): 2.6 both hints 
+- Blank page rebuild time: 
+- One thing that was hard: knowing when to use try and except or raising errors
+- One thing that clicked: opening and reading csv, learning .setddefault("new_key", list)
+
